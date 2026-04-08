@@ -1,0 +1,7 @@
+printfn "Lesson 02 - Generative AI Techniques"
+printfn ""
+printfn "Run one of the subprojects:"
+printfn "- dotnet run --project src/Lesson02.GenerativeAITechniques/Part01.TextCompletionsChat"
+printfn "- dotnet run --project src/Lesson02.GenerativeAITechniques/Part02.StreamingStructuredOutput"
+printfn "- dotnet run --project src/Lesson02.GenerativeAITechniques/Part03.FunctionCalling"
+printfn "- dotnet run --project src/Lesson02.GenerativeAITechniques/Part04.MiddlewarePipeline"

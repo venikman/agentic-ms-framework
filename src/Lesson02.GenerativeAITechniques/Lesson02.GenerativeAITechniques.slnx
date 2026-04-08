@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Common/">
+    <Project Path="Common/Lesson02.Common.fsproj" />
+  </Folder>
+  <Project Path="Lesson02.GenerativeAITechniques.fsproj" />
+  <Project Path="Part01.TextCompletionsChat/Part01.TextCompletionsChat.fsproj" />
+  <Project Path="Part02.StreamingStructuredOutput/Part02.StreamingStructuredOutput.fsproj" />
+  <Project Path="Part03.FunctionCalling/Part03.FunctionCalling.fsproj" />
+  <Project Path="Part04.MiddlewarePipeline/Part04.MiddlewarePipeline.fsproj" />
+</Solution>
